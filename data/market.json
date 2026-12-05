@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "fetched_at": "2026-12-05T02:39:17Z",
+ "fetched_at": "2026-12-05T03:01:15Z",
  "series": {
   "spx": {
    "symbol": "^GSPC",
@@ -2848,7 +2848,7 @@
     "hike": 100.0,
     "hold": 0.0,
     "cut": 0.0,
-    "implied_rate": 4.1401
+    "implied_rate": 4.1436
    }
   ]
  },
